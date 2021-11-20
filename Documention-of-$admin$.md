@@ -1,7 +1,9 @@
 # Documentaion-admin-
 Полное описание команд $admin$ для рч.
 
-
+Credits:
+* 0x7w1n36#9392
+* DolanBolan#3019
  
 ## Команда на кик
 
